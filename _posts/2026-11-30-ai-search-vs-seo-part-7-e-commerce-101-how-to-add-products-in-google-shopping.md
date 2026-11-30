@@ -23,13 +23,12 @@ excerpt: "How do you add a product to Google Shopping? I did it for one $27 onli
 ---
 
 <p class="align-center">
-  <img src="/images/ai-search-vs-seo-part-7.png" alt="Google Merchant Center product list showing one product, 'The Closet That Stays Organized', product ID closet-course-27, price $27.00, in stock, status Under review, with 'Not showing on Google: 1' above the table." style="max-width: 100%; height: auto;" />
-  <br><em>Merchant Center on 27 November: one product, Under review. The account name is cropped out.</em>
+  <img src="/images/ai-search-vs-seo-part-7.png" alt="Illustration: six platforms support Google; only Etsy works out of the box." style="max-width: 100%; height: auto;" />
 </p>
 
 ## The short version
 
-[Part 6](https://feroshjacob.github.io/posts/2026/11/21/ai-search-vs-seo-part-6-chatgpt-helps-you-shop-claude-helps-you-build) ended on ChatGPT shopping. This is the Google side, done on one product: "The Closet That Stays Organized", a $27 online course sold by [Naomi Organizing](https://www.naomiorganizing.com/courses).
+[Part 6](https://feroshjacob.github.io/posts/2026/11/21/ai-search-vs-seo-part-6-chatgpt-helps-you-shop-claude-helps-you-build) ended on ChatGPT shopping. This is the Google side, on one product: "The Closet That Stays Organized", a $27 online course sold by [Naomi Organizing](https://www.naomiorganizing.com/courses).
 
 You need a product page on your own domain, the seller's own Merchant Center account (separate from a Google Business Profile), a claimed website, shipping and return settings, and a feed, a file listing your products. The feed was the easy part.
 
@@ -39,30 +38,30 @@ In 2020 Google counted "hundreds of millions of shopping searches on Google each
 
 ## Do the big platforms do this for you?
 
-All six support Google. Five of the six do not work out of the box: each needs a Merchant Center account created or linked, plus setup. Etsy is the exception. ChatGPT is thinner still: OpenAI names only Shopify as needing no work from the merchant, and Etsy only on a 2025 page. "Not named" means I searched OpenAI's pages and none names that platform.
+All six support Google. Five do not work out of the box: every one except Etsy needs its own Google Merchant Center account, linked to the store. ChatGPT is thinner still: OpenAI names only Shopify as needing no work from the merchant, and Etsy only on a 2025 page. "Not named" means I searched OpenAI's pages and none names that platform.
 
-| Platform | Supports Google | Works out of the box? | What you must set up | ChatGPT | Reference |
+| Platform | Supports Google | Works out of the box? | What else you must set up | ChatGPT | Reference |
 |---|---|---|---|---|---|
-| Shopify | Yes: Google & YouTube channel, "automatically syncs your products" | No: Merchant Center account needed | Install the channel, add Merchant Center, policies and shipping rates | Yes, on by default for eligible stores: "No additional work is required from individual merchants" ([OpenAI, 2026](https://openai.com/index/powering-product-discovery-in-chatgpt/)) | [Shopify](https://help.shopify.com/en/manual/online-sales-channels/google), [requirements](https://help.shopify.com/en/manual/online-sales-channels/google/requirements), [App Store](https://apps.shopify.com/google) |
-| WooCommerce | Yes: Google for WooCommerce extension | No: "create a new Merchant Center account or link an existing account" | Install the extension, connect Merchant Center | Not named on any OpenAI page; not out of the box | [WooCommerce](https://woocommerce.com/document/google-listings-and-ads/) |
-| Squarespace | Yes: Google Shopping integration | No: you "sign up for Google Merchant Center" yourself | Create the account, link, verify and claim the site | Not named on any OpenAI page; not out of the box | [Squarespace](https://www.squarespace.com/blog/how-to-sell-on-google) |
-| Wix | Yes: Google & YouTube dashboard | No: "you need to connect to a Google Merchant Center account" | Connect Merchant Center, then complete Google's checklist | Not named on any OpenAI page; not out of the box | [Wix](https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-shopping) |
-| BigCommerce | Yes: Ads and Listings on Google app | No: merchants "connect their store to the Google Merchant Center" | Install the app, connect Merchant Center | Not named on any OpenAI page; not out of the box | [BigCommerce](https://www.bigcommerce.com/press/releases/bigcommerce-launches-ads-and-listings-on-google-giving-merchants-a-one-stop-shop-to-list-and-sync-products-for-free/) |
+| Shopify | Yes: Google & YouTube channel, "automatically syncs your products" | No | A Refund Policy and Terms of Service in the footer menu, a contact method customers can see, a payment provider; shipping rates in some countries | Yes, on by default for eligible stores: "No additional work is required from individual merchants" ([OpenAI, 2026](https://openai.com/index/powering-product-discovery-in-chatgpt/)) | [Shopify](https://help.shopify.com/en/manual/online-sales-channels/google), [requirements](https://help.shopify.com/en/manual/online-sales-channels/google/requirements), [App Store](https://apps.shopify.com/google) |
+| WooCommerce | Yes: Google for WooCommerce extension | No | Install the Google for WooCommerce extension; multi-client Merchant Center accounts are not supported | Not named on any OpenAI page; not out of the box | [WooCommerce](https://woocommerce.com/document/google-listings-and-ads/) |
+| Squarespace | Yes: Google Shopping integration | No | US-based stores with physical products and a shipping option only; paste Google's verification code into the site header, then verify and claim the site | Not named on any OpenAI page; not out of the box | [Squarespace](https://www.squarespace.com/blog/how-to-sell-on-google) |
+| Wix | Yes: Google & YouTube dashboard | No | Product pages with no password, Terms of Service with a refund policy; "Digital and subscription products cannot be sold in Google Shopping" | Not named on any OpenAI page; not out of the box | [Wix](https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-shopping) |
+| BigCommerce | Yes: Ads and Listings on Google app | No | Install the Ads and Listings on Google app; launched in 2021 for US merchants selling in USD | Not named on any OpenAI page; not out of the box | [BigCommerce](https://www.bigcommerce.com/press/releases/bigcommerce-launches-ads-and-listings-on-google-giving-merchants-a-one-stop-shop-to-list-and-sync-products-for-free/) |
 | Etsy | Yes: Etsy lists its sellers' products on Google itself | Yes, for eligible US shops using Offsite Ads: "There's nothing you need to do" | Nothing | Partly: OpenAI's September 2025 page says US users can "buy directly from U.S. Etsy sellers right in chat" ([OpenAI, 2025](https://openai.com/index/buy-it-in-chatgpt/)); its 2026 pages do not name Etsy | [Etsy](https://community.etsy.com/forum/announcements-290/topic/now-shoppers-can-find-and-purchase-etsy-listings-directly-on-google-22456/) |
 
-How many products on these platforms actually get listed? No platform publishes it, and Google publishes no disapproval rate. I searched their help pages and found no figure, so I offer none. My example is a custom site on none of these platforms, so it uses a two-line feed.
+How many products on these platforms get listed? No platform publishes it, and Google publishes no disapproval rate. I searched their help pages and found no figure. My example, a custom site on none of them, uses a two-line feed.
 
 ## How do I add a product to Google Shopping?
 
 **1. Build a product page on your own domain.** Her "Courses" link opened a checkout page that asked search engines not to index it and had no product data. We built `/courses`: her copy, the image, the price, a buy button, Product and Offer markup (hidden labels telling Google price and availability), and a [terms page](https://www.naomiorganizing.com/terms-and-conditions) with her no-refund policy. Every feed value must already be on that page.
 
-**2. Use the seller's Merchant Center account.** The verification tag belongs to the login that made it. I first made the tag in my own account and claimed her site there; it had to be claimed again from hers. Check the account name in the top right before every step.
+**2. Use the seller's Merchant Center account.** The verification tag belongs to the login that made it. I first made the tag in my own account and claimed her site there; it had to be claimed again from hers. Check the account name, top right, before every step.
 
-**3. Claim the website once.** Google allows one claim per URL. Google mailed me that feeds linking to the URL "will be automatically disapproved". That was the right outcome: the claim now sits in her account.
+**3. Claim the website once.** Google allows one claim per URL. Google mailed me that feeds linking to the URL "will be automatically disapproved". Right outcome: the claim now sits in her account.
 
 **4. Set shipping and returns.** [Free listings](https://support.google.com/merchants/answer/9199328) in the US require shipping settings; Google recommends adding a return policy. For the course: United States, free, zero days, returns not accepted, linking the terms page.
 
-**5. Serve the feed from the site.** "Add products from a file" takes a link and fetches it daily. The site serves it from the course page's data, so the two cannot disagree. The feed is a two-line tab-separated file (description shortened):
+**5. Serve the feed from the site.** "Add products from a file" takes a link and fetches it daily. The site serves it from the course page's data, so the two cannot disagree. The two-line, tab-separated feed (description shortened):
 
 ```text
 id	title	description	link	image_link	availability	price	condition	brand	identifier_exists	shipping
@@ -80,6 +79,11 @@ Google does not say. Its [unsupported content](https://support.google.com/mercha
 ## Where it stands
 
 The course is Under review; the return-policy review can take up to 10 business days ([Google](https://developers.google.com/merchant/api/guides/online-return-policies/overview)). I will say it shows only when a screenshot proves it.
+
+<p class="align-center">
+  <img src="/images/ai-search-vs-seo-part-7-merchant-center.png" alt="Google Merchant Center product list showing one product, 'The Closet That Stays Organized', product ID closet-course-27, price $27.00, in stock, status Under review, with 'Not showing on Google: 1' above the table." style="max-width: 100%; height: auto;" />
+  <br><em>Merchant Center on 27 November: one product, Under review. The account name is cropped out.</em>
+</p>
 
 ## What's next
 
