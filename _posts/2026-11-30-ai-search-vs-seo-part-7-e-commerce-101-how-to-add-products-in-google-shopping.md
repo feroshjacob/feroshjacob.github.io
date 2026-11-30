@@ -48,9 +48,9 @@ Mostly yes. "Not stated" means the page does not say.
 | Squarespace | Built-in Google Shopping integration | Yes: syncs "on a regular basis" | Free listings; pay only for Google ad campaigns; US store, physical products | [Squarespace](https://www.squarespace.com/blog/how-to-sell-on-google) |
 | Wix | Google & YouTube dashboard; you list products | Not stated | Not stated | [Wix](https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-shopping) |
 | BigCommerce | Ads and Listings on Google app | Syncs products to Merchant Center | App lets merchants "add products for free" (2021 release) | [BigCommerce](https://www.bigcommerce.com/press/releases/bigcommerce-launches-ads-and-listings-on-google-giving-merchants-a-one-stop-shop-to-list-and-sync-products-for-free/) |
-| Etsy | Etsy does it; sellers do not connect their own Merchant Center | Yes, nothing to set up: "There's nothing you need to do" | Free placements: no fee when a listing appears or sells; paid Offsite Ads carry a fee on sales | [Etsy](https://community.etsy.com/forum/announcements-290/topic/now-shoppers-can-find-and-purchase-etsy-listings-directly-on-google-22456/) |
+| Etsy | Etsy lists its sellers' products on Google itself | Yes, nothing to set up: "There's nothing you need to do" | Free placements: no fee when a listing appears or sells; paid Offsite Ads carry a fee on sales | [Etsy](https://community.etsy.com/forum/announcements-290/topic/now-shoppers-can-find-and-purchase-etsy-listings-directly-on-google-22456/) |
 
-Etsy sellers connect nothing. The example below has no such channel, so it uses a two-line feed.
+The example below has no such channel, so it uses a two-line feed.
 
 ## How do I add a product to Google Shopping?
 
