@@ -33,6 +33,25 @@ excerpt: "How do you add a product to Google Shopping? I did it for one $27 onli
 
 You need a product page on your own domain, the seller's own Merchant Center account, a website claimed once, shipping and return settings, and a feed (a small file that lists your products for Google). The feed was the easy part. The course is under review, not yet showing on Google.
 
+## Why does Google Shopping matter for a small shop?
+
+Google said in April 2020, when US listings became free, there are "hundreds of millions of shopping searches on Google each day" ([Google, 2020](https://blog.google/products/shopping/its-now-free-to-sell-on-google)). And in a 2026 survey of 1,295 US consumers by Smarty Marketing, 56.68% said they start their buying journeys by searching Google, against 28.96% for Amazon ([Smarty Marketing, 2026](https://www.smarty.marketing/google-vs-chatgpt-shopping-decisions/)). Google says free listings are, in most cases, on by default ([Google](https://support.google.com/merchants/answer/9199328)).
+
+## Do the big platforms do this for you?
+
+Mostly yes. "Not stated" means the page does not say.
+
+| Platform | How products reach Merchant Center | Automatic sync? | Cost | Reference |
+|---|---|---|---|---|
+| Shopify | Google & YouTube channel from the App Store | Yes: "automatically syncs your products" | Channel fee not stated; listings in the Shopping tab "for free" for eligible US stores | [Shopify](https://help.shopify.com/en/manual/online-sales-channels/google) |
+| WooCommerce | Google Listings & Ads extension | Yes: updated "in real time" | Product sync "for free"; ads pay-per-click | [WooCommerce](https://woocommerce.com/products/google-listings-and-ads/) |
+| Squarespace | Built-in Google Shopping integration | Yes: syncs "on a regular basis" | Free listings; pay only for Google ad campaigns; US store, physical products | [Squarespace](https://www.squarespace.com/blog/how-to-sell-on-google) |
+| Wix | Google & YouTube dashboard; you list products | Not stated | Not stated | [Wix](https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-shopping) |
+| BigCommerce | Ads and Listings on Google app | Syncs products to Merchant Center | App lets merchants "add products for free" (2021 release) | [BigCommerce](https://www.bigcommerce.com/press/releases/bigcommerce-launches-ads-and-listings-on-google-giving-merchants-a-one-stop-shop-to-list-and-sync-products-for-free/) |
+| Etsy | Etsy does it; sellers do not connect their own Merchant Center | Yes, nothing to set up: "There's nothing you need to do" | Free placements: no fee when a listing appears or sells; paid Offsite Ads carry a fee on sales | [Etsy](https://community.etsy.com/forum/announcements-290/topic/now-shoppers-can-find-and-purchase-etsy-listings-directly-on-google-22456/) |
+
+Etsy sellers connect nothing. The example below has no such channel, so it uses a two-line feed.
+
 ## How do I add a product to Google Shopping?
 
 **1. Build a product page on your own domain.** Her site's "Courses" menu link opened the checkout page, the only place the course existed online. That page asked search engines not to index it, had no product data, and sat on the checkout provider's address. A checkout page is not a product page. We built `/courses`: her copy, the image, the price, a buy button, Product and Offer markup (hidden labels that tell Google the price and availability), and a [terms page](https://www.naomiorganizing.com/terms-and-conditions) with her no-refund policy. Every value the feed carries (price, availability, link, image) must already be on that page; Google disapproves a mismatch.
@@ -67,3 +86,15 @@ At the time of writing, the course is Under review; the return-policy review can
 ## What's next
 
 Part 8: the same course in ChatGPT, a separate route where the owner applies through OpenAI, verifies her identity, and submits a one-row product file pointing at the same page.
+
+## References
+
+- Google, "It's now free to sell on Google": https://blog.google/products/shopping/its-now-free-to-sell-on-google
+- Smarty Marketing, Google vs ChatGPT shopping survey: https://www.smarty.marketing/google-vs-chatgpt-shopping-decisions/
+- Google, free listings: https://support.google.com/merchants/answer/9199328
+- Shopify: https://help.shopify.com/en/manual/online-sales-channels/google
+- WooCommerce: https://woocommerce.com/products/google-listings-and-ads/
+- Squarespace: https://www.squarespace.com/blog/how-to-sell-on-google
+- Wix: https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-shopping
+- BigCommerce: https://www.bigcommerce.com/press/releases/bigcommerce-launches-ads-and-listings-on-google-giving-merchants-a-one-stop-shop-to-list-and-sync-products-for-free/
+- Etsy: https://community.etsy.com/forum/announcements-290/topic/now-shoppers-can-find-and-purchase-etsy-listings-directly-on-google-22456/
