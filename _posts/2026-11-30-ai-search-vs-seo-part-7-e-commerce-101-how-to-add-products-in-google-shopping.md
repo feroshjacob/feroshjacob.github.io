@@ -35,22 +35,22 @@ You need a product page on your own domain, the seller's own Merchant Center acc
 
 ## Why does Google Shopping matter for a small shop?
 
-Google said in April 2020, when US listings became free, there are "hundreds of millions of shopping searches on Google each day" ([Google, 2020](https://blog.google/products/shopping/its-now-free-to-sell-on-google)). And in a 2026 survey of 1,295 US consumers by Smarty Marketing, 56.68% said they start their buying journeys by searching Google, against 28.96% for Amazon ([Smarty Marketing, 2026](https://www.smarty.marketing/google-vs-chatgpt-shopping-decisions/)). Google says free listings are, in most cases, on by default ([Google](https://support.google.com/merchants/answer/9199328)).
+Back in April 2020, when it made US listings free, Google counted "hundreds of millions of shopping searches on Google each day" ([Google, 2020](https://blog.google/products/shopping/its-now-free-to-sell-on-google)). That is six years old, and Google gives no newer figure on that page. In a survey published by Smarty Marketing in 2026 of 1,295 US consumers, 57% said they start their buying journeys by searching Google, against 29% for Amazon ([Smarty Marketing, 2026](https://www.smarty.marketing/google-vs-chatgpt-shopping-decisions/)). Google says free listings are, in most cases, on by default ([Google](https://support.google.com/merchants/answer/9199328)). So the audience is there and the listing is free; the work is getting your product in front of Google correctly.
 
 ## Do the big platforms do this for you?
 
-Mostly yes. "Not stated" means the page does not say.
+Mostly yes. "Not stated" means the page does not say. Two sources are older: BigCommerce's is a 2021 press release and Squarespace's a 2023 article.
 
-| Platform | How products reach Merchant Center | Automatic sync? | Cost | Reference |
-|---|---|---|---|---|
-| Shopify | Google & YouTube channel from the App Store | Yes: "automatically syncs your products" | Channel fee not stated; listings in the Shopping tab "for free" for eligible US stores | [Shopify](https://help.shopify.com/en/manual/online-sales-channels/google) |
-| WooCommerce | Google Listings & Ads extension | Yes: updated "in real time" | Product sync "for free"; ads pay-per-click | [WooCommerce](https://woocommerce.com/products/google-listings-and-ads/) |
-| Squarespace | Built-in Google Shopping integration | Yes: syncs "on a regular basis" | Free listings; pay only for Google ad campaigns; US store, physical products | [Squarespace](https://www.squarespace.com/blog/how-to-sell-on-google) |
-| Wix | Google & YouTube dashboard; you list products | Not stated | Not stated | [Wix](https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-shopping) |
-| BigCommerce | Ads and Listings on Google app | Syncs products to Merchant Center | App lets merchants "add products for free" (2021 release) | [BigCommerce](https://www.bigcommerce.com/press/releases/bigcommerce-launches-ads-and-listings-on-google-giving-merchants-a-one-stop-shop-to-list-and-sync-products-for-free/) |
-| Etsy | Etsy lists its sellers' products on Google itself | Yes, nothing to set up: "There's nothing you need to do" | Free placements: no fee when a listing appears or sells; paid Offsite Ads carry a fee on sales | [Etsy](https://community.etsy.com/forum/announcements-290/topic/now-shoppers-can-find-and-purchase-etsy-listings-directly-on-google-22456/) |
+| Platform | How your products get to Google | Automatic sync? | Free part | Paid part | Reference |
+|---|---|---|---|---|---|
+| Shopify | Google & YouTube channel from the App Store | Yes: "automatically syncs your products" | App is "Free to install" ([App Store](https://apps.shopify.com/google)); listings in the Shopping tab "for free" for eligible US stores | Ads | [Shopify](https://help.shopify.com/en/manual/online-sales-channels/google) |
+| WooCommerce | Google Listings & Ads extension | Yes: updated "in real time" | Product sync "for free" (extension price not stated) | Ads, pay-per-click | [WooCommerce](https://woocommerce.com/products/google-listings-and-ads/) |
+| Squarespace | Built-in Google Shopping integration | Yes: syncs "on a regular basis" | Free listings; US store, physical products | Google ad campaigns | [Squarespace](https://www.squarespace.com/blog/how-to-sell-on-google) |
+| Wix | Google & YouTube dashboard; you choose which products to list | Not stated | Not stated; Wix says digital and subscription products cannot be listed | Not stated | [Wix](https://support.wix.com/en/article/wix-stores-adding-and-setting-up-google-shopping) |
+| BigCommerce | Ads and Listings on Google app | Syncs products to Merchant Center | App lets merchants "add products for free" | Not stated | [BigCommerce](https://www.bigcommerce.com/press/releases/bigcommerce-launches-ads-and-listings-on-google-giving-merchants-a-one-stop-shop-to-list-and-sync-products-for-free/) |
+| Etsy | Etsy lists its sellers' products on Google itself | Yes for eligible US shops that use Offsite Ads; nothing to set up: "There's nothing you need to do" | Free placements: no fee when a listing appears or sells | Paid Offsite Ads carry a fee on sales | [Etsy](https://community.etsy.com/forum/announcements-290/topic/now-shoppers-can-find-and-purchase-etsy-listings-directly-on-google-22456/) |
 
-The example below has no such channel, so it uses a two-line feed.
+On every platform the listing itself is free; what you pay for is ads, and on some, the store plan. The site in my example is a custom-built site with none of these platforms behind it, so it uses a two-line feed.
 
 ## How do I add a product to Google Shopping?
 
@@ -60,7 +60,7 @@ The example below has no such channel, so it uses a two-line feed.
 
 **3. Claim the website once.** Google allows one claim per URL. My account lost it, and Google mailed me: "Any data feeds submitted to your Google Merchant Center account that link to pages under the above URL will be automatically disapproved." Alarming, but correct: her account holds the claim. Have the seller create the account, add you as a user, and generate the tag inside it.
 
-**4. Set shipping and returns.** [Free listings](https://support.google.com/merchants/answer/9199328) in the US need both. For a digital course: United States, free, zero days; returns not accepted, linking the terms page. Merchant Center then said "Your products can now show on Google." I first filled shipping in my own account and noticed the mistake from the account name shown in the top right, and redid it in hers. Check that name before every step.
+**4. Set shipping and returns.** [Free listings](https://support.google.com/merchants/answer/9199328) in the US require shipping settings, and Google recommends adding a return policy. For a digital course: United States, free, zero days; returns not accepted, linking the terms page. Merchant Center then said "Your products can now show on Google." I first filled shipping in my own account and noticed the mistake from the account name shown in the top right, and redid it in hers. Check that name before every step.
 
 **5. Serve the feed from the site.** "Add products from a file" takes a link and fetches it daily. The site serves it from the same data as the course page, so the two cannot disagree. A one-product feed is a two-line, tab-separated text file (description shortened):
 
@@ -75,7 +75,7 @@ A course has no barcode, so `identifier_exists` is `no`; shipping is zero. On th
 
 ## Is a course even allowed on Google Shopping?
 
-Google does not say. Its [unsupported content](https://support.google.com/merchants/answer/6150006) page bans services: "Labor, time, effort, expertise, or actions, which do not result in ownership of a tangible product are not allowed", with streaming content as an example. No Google page names online courses either way, so disapproval is possible. The page now states the length ("10 videos, about 53 minutes in total") above the buy button, so a reviewer sees the product.
+Google does not say. Its [unsupported content](https://support.google.com/merchants/answer/6150006) page bans services: "Labor, time, effort, expertise, or actions, which do not result in ownership of a tangible product are not allowed", with streaming content as an example. No Google page names online courses either way. Wix's own help page goes further and tells its sellers "Digital and subscription products cannot be sold in Google Shopping", so disapproval is a real possibility. The page now states the length ("10 videos, about 53 minutes in total") above the buy button, so a reviewer sees the product.
 
 If disapproved, the Product markup can still earn the organic product snippet, and a Business Profile product (title, $27, link to the page) is a sure Google surface for a local business.
 
@@ -92,6 +92,7 @@ Part 8: the same course in ChatGPT, a separate route where the owner applies thr
 - Google, "It's now free to sell on Google": https://blog.google/products/shopping/its-now-free-to-sell-on-google
 - Smarty Marketing, Google vs ChatGPT shopping survey: https://www.smarty.marketing/google-vs-chatgpt-shopping-decisions/
 - Google, free listings: https://support.google.com/merchants/answer/9199328
+- Shopify App Store: https://apps.shopify.com/google
 - Shopify: https://help.shopify.com/en/manual/online-sales-channels/google
 - WooCommerce: https://woocommerce.com/products/google-listings-and-ads/
 - Squarespace: https://www.squarespace.com/blog/how-to-sell-on-google
