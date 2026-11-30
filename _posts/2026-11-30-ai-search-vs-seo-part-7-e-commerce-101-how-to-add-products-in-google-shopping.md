@@ -34,7 +34,7 @@ You need a product page on your own domain, the seller's own Merchant Center acc
 
 ## Why does Google Shopping matter for a small shop?
 
-In 2020 Google counted "hundreds of millions of shopping searches on Google each day" ([Google, 2020](https://blog.google/products/shopping/its-now-free-to-sell-on-google)),. A survey of 1,295 US consumers (page updated September 2026) found 57% start buying journeys on Google, against 29% on Amazon ([Smarty Marketing, 2026](https://www.smarty.marketing/google-vs-chatgpt-shopping-decisions/)). Free listings are on by default in most cases ([Google](https://support.google.com/merchants/answer/9199328)).
+In 2020 Google counted "hundreds of millions of shopping searches on Google each day" ([Google, 2020](https://blog.google/products/shopping/its-now-free-to-sell-on-google)). A survey of 1,295 US consumers (page updated September 2026) found 57% start buying journeys on Google, against 29% on Amazon ([Smarty Marketing, 2026](https://www.smarty.marketing/google-vs-chatgpt-shopping-decisions/)). Free listings are on by default in most cases ([Google](https://support.google.com/merchants/answer/9199328)).
 
 ## Do the big platforms do this for you?
 
