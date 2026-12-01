@@ -126,17 +126,17 @@
   ],
   "teaching": [
     {
-      "course": "Teaching experience 1",
-      "institution": "University 1, Department",
-      "date": "2014-01-01",
-      "role": "Undergraduate course",
-      "description": ""
+      "course": "Part-Time Assistant Professor, Computer Science and Software Engineering",
+      "institution": "Kennesaw State University",
+      "date": "2017-01-01",
+      "role": "Part-time faculty; 2023 CCSE Outstanding Part-time Teaching Award",
+      "description": "Nineteen sections of computer science and software engineering courses since 2017."
     },
     {
-      "course": "Teaching experience 2",
-      "institution": "University 1, Department",
-      "date": "2015-01-01",
-      "role": "Workshop",
+      "course": "Teaching Assistant, Calculus I and II",
+      "institution": "Clarkson University, Department of Mathematics",
+      "date": "2008-01-01",
+      "role": "Teaching Assistant",
       "description": ""
     }
   ],
