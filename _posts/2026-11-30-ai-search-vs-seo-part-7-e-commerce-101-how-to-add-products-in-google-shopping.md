@@ -18,8 +18,6 @@ tags:
   - small business
 image: /images/ai-search-vs-seo-part-7.png
 excerpt: "How do you add a product to Google Shopping? I did it for one $27 online course: a product page on the seller's own domain, her own Merchant Center account, one website claim, shipping and returns, and a two-line feed served from the site. The feed was the easy part. The course is under review, and Google does not say whether courses are allowed."
-# NAMING (Ferosh decides before publishing). Alternative for the opening paragraph's example sentence, without the business name:
-# "The example is one product: "The Closet That Stays Organized", a $27 online course sold by a professional organizer in metro Atlanta."
 ---
 
 <p class="align-center">
