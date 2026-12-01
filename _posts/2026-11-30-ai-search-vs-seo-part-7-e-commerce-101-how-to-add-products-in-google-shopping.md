@@ -17,7 +17,7 @@ tags:
   - digital products
   - small business
 image: /images/ai-search-vs-seo-part-7.png
-excerpt: "How do you add a product to Google Shopping? I did it for one $27 online course: a product page on the seller's own domain, her own Merchant Center account, one website claim, shipping and returns, and a two-line feed served from the site. The feed was the easy part. The course is under review, and Google does not say whether courses are allowed."
+excerpt: "How do you add a product to Google Shopping? I did it for one $27 online course: a product page on the seller's own domain, her own Merchant Center account, one website claim, shipping and returns, and a two-line feed served from the site. The feed was the easy part. The course is now live on Google Shopping, though Google still publishes no rule naming courses."
 ---
 
 <p class="align-center">
@@ -72,15 +72,15 @@ No barcode, so `identifier_exists` is `no`.
 
 ## Is a course even allowed on Google Shopping?
 
-Google does not say. Its [unsupported content](https://support.google.com/merchants/answer/6150006) page bans services: "Labor, time, effort, expertise, or actions, which do not result in ownership of a tangible product are not allowed". The same page bans eBooks, though it says that line applies to Shopping ads, not free listings. No Google page names online courses either way, and Wix tells its sellers "Digital and subscription products cannot be sold in Google Shopping", so disapproval is possible. If so, a Business Profile product remains.
+Google approved this listing but names no rule on courses. Its [unsupported content](https://support.google.com/merchants/answer/6150006) page bans services: "Labor, time, effort, expertise, or actions, which do not result in ownership of a tangible product are not allowed". The same page bans eBooks, but says that applies to Shopping ads, not free listings. No Google page names online courses either way, and Wix tells its sellers "Digital and subscription products cannot be sold in Google Shopping", so disapproval was possible.
 
 ## Where it stands
 
-The course is Under review; the return-policy review can take up to 10 business days ([Google](https://developers.google.com/merchant/api/guides/online-return-policies/overview)). I will say it shows only when a screenshot proves it.
+On 1 December 2026 the course shows on Google Shopping: a search for its exact title and the business name shows it first, $27.00, "In stock online", free delivery, "Final sale". That is one exact-title search, not a general ranking.
 
 <p class="align-center">
-  <img src="/images/ai-search-vs-seo-part-7-merchant-center.png" alt="Google Merchant Center product list showing one product, 'The Closet That Stays Organized', product ID closet-course-27, price $27.00, in stock, status Under review, with 'Not showing on Google: 1' above the table." style="max-width: 100%; height: auto;" />
-  <br><em>Merchant Center on 27 November: one product, Under review. The account name is cropped out.</em>
+  <img src="/images/ai-search-vs-seo-part-7-google-shopping-live.jpg" alt="Google Shopping: the course is the first result at $27.00, in stock online, free delivery." style="max-width: 100%; height: auto;" />
+  <br><em>Google Shopping, 1 December.</em>
 </p>
 
 ## What's next
