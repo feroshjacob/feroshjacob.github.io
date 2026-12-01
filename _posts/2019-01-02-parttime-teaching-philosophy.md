@@ -2,7 +2,7 @@
 title: 'Teaching Philosophy as a Part-Time Teacher'
 date: 2019-01-02
 permalink: /posts/2019/01/parttime-teaching-philosophy
-excerpt: Between 2017 and 2025, I consistently taught undergraduate or graduate courses in most semesters while balancing my teaching responsibilities with a full-time position in industry.
+excerpt: Since 2017, I have consistently taught undergraduate or graduate courses in most semesters while balancing my teaching responsibilities with a full-time position in industry.
 categories:
   - teaching
 tags:
@@ -14,6 +14,8 @@ tags:
   
 ---
 
+*Updated 2026-12: the years in this post now read "since 2017".*
+
 
 
 
@@ -24,7 +26,7 @@ Teaching Experience
 
 My first university-level teaching experience was as an instructor for Calculus I, an opportunity that helped me appreciate the three pillars of effective teaching: preparation, lecturing, and assessment. Following positive student feedback, I was invited to teach Calculus II the following semester.
 
-Between 2017 and 2025, I consistently taught undergraduate or graduate courses in most semesters while balancing my teaching responsibilities with a full-time position in industry. This experience has deepened my understanding of how students learn and how to adapt instruction to their needs. Some key examples include:
+Since 2017, I have consistently taught undergraduate or graduate courses in most semesters while balancing my teaching responsibilities with a full-time position in industry. This experience has deepened my understanding of how students learn and how to adapt instruction to their needs. Some key examples include:
 
 * CS 1301 – Programming Principles I:
 This gateway course often included freshmen and non-CS majors, with historically high DFWI (Drop, Fail, Withdraw, Incomplete) rates. I began each class by emphasizing the real-world relevance of programming and showcasing industry applications. This approach helped improve student engagement, reduce failure rates, and inspire many students to pursue internships.
