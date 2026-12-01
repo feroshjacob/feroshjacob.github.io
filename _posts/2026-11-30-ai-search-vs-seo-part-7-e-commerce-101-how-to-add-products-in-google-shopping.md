@@ -38,7 +38,7 @@ In 2020 Google counted "hundreds of millions of shopping searches on Google each
 
 ## Do the big platforms do this for you?
 
-All six support Google, yet only Etsy works out of the box: the other five each need their own Google Merchant Center account, linked to the store. ChatGPT flips it: there, Shopify is the one that works out of the box (OpenAI: "No additional work is required from individual merchants"), Etsy appears on a 2025 OpenAI page, and the other four are not named. "Not named" means I searched OpenAI's pages and none names that platform.
+All six support Google, yet only Etsy works out of the box: the other five each need their own Google Merchant Center account, linked to the store. ChatGPT flips it: there, Shopify is the one that works out of the box, Etsy appears on a 2025 OpenAI page, and the other four are not named. "Not named" means I searched OpenAI's pages and none names that platform.
 
 | Platform | Supports Google | Works out of the box? | What else you must set up | ChatGPT | Reference |
 |---|---|---|---|---|---|
