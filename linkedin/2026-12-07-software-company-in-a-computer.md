@@ -2,7 +2,7 @@
 post_title: "A Software Company in a Computer: What a One-Person Company Can Now Own"
 post_url: "https://feroshjacob.github.io/posts/2026/12/07/software-company-in-a-computer"
 post_slug: "2026-12-07-software-company-in-a-computer"
-linkedin_status: ready
+linkedin_status: "published"
 visibility: PUBLIC
 post_image: "/images/software-company-in-a-computer.png"
 company_reshare_text: "Our founder, Ferosh Jacob, lists what a one-person software company needs, from code and deploys to client mail and monitoring, and which parts to rent in the cloud or own on one computer run by AI agents."
@@ -12,6 +12,11 @@ hashtags:
   - SelfHosting
   - SmallBusiness
   - SoftwareScarcity
+linkedin_post_urn: "urn:li:share:7535675015997018112"
+linkedin_published_at: "2026-12-07T12:02:10.823989+00:00"
+linkedin_thumbnail_urn: "urn:li:image:D4E10AQGdmbDiuiXbbw"
+company_reshare_urn: "urn:li:share:7535675050943815680"
+company_reshared_at: "2026-12-07T12:02:18.722958+00:00"
 ---
 
 If software can be built around a customer's work, it can be built around mine too.
