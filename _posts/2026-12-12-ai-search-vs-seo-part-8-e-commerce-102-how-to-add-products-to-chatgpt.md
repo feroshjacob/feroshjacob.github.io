@@ -46,8 +46,6 @@ Every value should already be on your product page. If you did Part 7, it is mos
 
 **5. Upload.** Upload the file, follow the remaining prompts, and submit.
 
-*(Naomi: your Business Hub screenshot goes here, cropped to remove account details.)*
-
 **6. Wait for the review.** Business Hub told Naomi: "Your products are being checked before they can appear on your business profile. This may take a few minutes to a few hours." The file was accepted; the product still had to pass review.
 
 **7. Verify.** Come back to Business Hub for the review status, fix any errors, and once approved, check that the price and purchase link are right.
