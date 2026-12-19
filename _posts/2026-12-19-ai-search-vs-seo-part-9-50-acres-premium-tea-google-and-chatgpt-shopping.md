@@ -38,7 +38,7 @@ He came to the United States to study business, stayed, and built a corporate ca
 
 ## Why his 50 Acres Premium Tea is a search problem
 
-Manuja put it to me this way: his tea is like Champagne. Champagne is a wine that comes from one specific region in France. Or like Vidalia onions, which come from one particular region in Georgia. Origin in a single region gives the product unique flavor and nutritional qualities. The same is true of 50 Acres Tea. The tea is grown at high elevation in one region of Sri Lanka. Once people taste it, they can tell the difference, and many of them switch to drinking only 50 Acres. Those people are his customers.
+Manuja put it to me this way: his tea is like Champagne. Champagne is a wine that comes from one specific region in France. Or like Vidalia onions, which come from one particular region in Georgia. Origin in a single region gives the product a unique flavor. The same is true of 50 Acres Tea. The tea is grown at high elevation in one region of Sri Lanka. Once people taste it, they can tell the difference, and many of them switch to drinking only 50 Acres. Those people are his customers.
 
 That turns the challenge into a search problem. His buyers are relatively few and spread across the country. They won’t walk past a shop. They have to find him, and today that happens mainly in two places: a search engine, and increasingly, an AI assistant.
 
