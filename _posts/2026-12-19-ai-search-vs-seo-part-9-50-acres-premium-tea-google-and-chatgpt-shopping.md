@@ -26,23 +26,23 @@ excerpt: "50 Acres sells single-region, high-elevation Ceylon tea from Sri Lanka
 
 ## The short version
 
-Manuja runs 50 Acres, a small online store selling single-region, high-elevation Ceylon tea from Sri Lanka. In my initial research I did not find another US retailer selling this kind of tea. People in Marietta who have tasted it love it. The problem is not the tea. It is that the people who would love it most cannot find it.
+Manuja Ranasinghe is the founder of 50 Acres and the creator of its teas. The Marietta, Georgia based business is a two year old online store selling single-region, high-elevation Ceylon tea from Sri Lanka. In my initial research, I couldn’t find another U.S. retailer offering tea of this kind. People in Marietta who have tasted it love it. The problem isn’t his tea, it’s that the people who would love a great, premium tea still can’t find 50 Acres Tea.
 
 This is the first part of a case study. It defines the problem and introduces the two shopping channels we are using: Google Shopping and ChatGPT. The only result so far is from Google, and it is early. The next part goes into detail on what we change, and hopefully has results.
 
 ## Who is Manuja?
 
-Manuja comes from a family of tea growers in Southern Sri Lanka, three generations and about 80 years of tea. On the [My Story](https://50acres.com/my-story/) page of his store he describes running between the tea bushes on his grandparents' estates as a child and tagging along to the factories to listen to talk about craft and flavour.
+Manuja Ranasinghe comes from a family of tea growers in southern Sri Lanka, a lineage spanning three generations and over eighty years. On the [“My Story”](https://50acres.com/my-story/) page of his site, he recalls some of his earliest memories: running and playing up and down the rolling hills of his grandparents’ tea estates, tagging along to the factories, and listening to his grandparents speak with workers and tea factory owners about growing and making tea.
 
-He came to the United States to study business, stayed, and built a corporate career. In 2022 he flew to Sri Lanka and, with friends, spent many trials blending tea with Sri Lankan fruits and native plants. Those blends became 50 Acres, the "private tea collection" he sells today: 19 teas, each a green or black tea from one region, high in the hills.
+He came to the United States to study business, stayed, and built a corporate career. In 2022 he decided to create his own blends specifically for the American palate. Back in Sri Lanka he reconnected with old friends and spent months experimenting with Sri Lankan fruits and native plants. Those blends became 50 Acres, the private tea collection he sells today. The store currently offers 19 blends. Every leaf comes from high-elevation gardens in a single region—the Uva region—which is the most distinctive thing about the tea he offers.
 
-## Why premium tea is a search problem
+## Why his 50 Acres Premium Tea is a search problem
 
-Manuja put it to me like this: tea is like champagne. Some people can really taste quality, and once they do, they only drink premium tea. Those people are his customers.
+Manuja put it to me this way: his tea is like Champagne. Champagne is a wine that comes from one specific region in France. Or like Vidalia onions, which come from one particular region in Georgia. Origin in a single region gives the product unique flavor and nutritional qualities. The same is true of 50 Acres Tea. The tea is grown at high elevation in one region of Sri Lanka. Once people taste it, they can tell the difference, and many of them switch to drinking only 50 Acres. Those people are his customers.
 
-That makes the problem a search problem. His buyers are few and spread across the country. They will not walk past his shop. They have to find him, and today that happens in two places: a search engine, and more and more, an AI assistant.
+That turns the challenge into a search problem. His buyers are relatively few and spread across the country. They won’t walk past a shop. They have to find him, and today that happens mainly in two places: a search engine, and increasingly, an AI assistant.
 
-When he decided to get serious about selling online, he asked me to look at the data, the same way I have done similar work at large retailers such as Home Depot. The difference now is AI. The same techniques, reading the data, finding where the demand is and testing changes one at a time, can be applied to a small business with 19 products.
+When he decided to get serious about selling online, he asked me to look at the data the same way I’ve done for large retailers such as Home Depot. The difference now is AI. The same techniques, such as reading the data, locating where demand actually is, and testing changes one at a time can be applied to a small business with nineteen products.
 
 ## Where did 50 Acres stand when we started?
 
