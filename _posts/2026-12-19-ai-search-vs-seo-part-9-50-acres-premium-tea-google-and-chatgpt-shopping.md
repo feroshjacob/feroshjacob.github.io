@@ -17,7 +17,7 @@ tags:
   - case study
   - ceylon tea
 image: /images/ai-search-vs-seo-part-9-manuja.png
-excerpt: "50 Acres sells single-region, high-elevation Ceylon tea from Sri Lanka. Its customers are the few who can taste the difference, so the question is how they find it. This first case-study part defines the problem, shows how the store got onto Google Shopping and ChatGPT, shares the only result so far (1.26K Google impressions, 19 clicks in about a week) and lists where we go next."
+excerpt: "50 Acres sells single-region, high-elevation Ceylon tea from Sri Lanka. Its customers are the few who can taste the difference, so the question is how they find it. This first case-study part defines the problem, shows how the store got onto Google Shopping and ChatGPT, shares the only result so far (1.26K Google impressions and 19 clicks in 28 days, nearly all in the last week) and lists where we go next."
 ---
 
 <p class="align-center">
@@ -34,7 +34,7 @@ This is the first part of a case study. It defines the problem and introduces th
 
 Manuja comes from a family of tea growers in Southern Sri Lanka, three generations and about 80 years of tea. On the [My Story](https://50acres.com/my-story/) page of his store he describes running between the tea bushes on his grandparents' estates as a child and tagging along to the factories to listen to talk about craft and flavour.
 
-He came to the United States to study business, stayed, and built a corporate career. In 2022 he went back to Sri Lanka and, with friends, spent many trials blending tea with Sri Lankan fruits and native plants. Those blends became 50 Acres, the "private tea collection" he sells today: 19 teas, each a green or black tea from one region, high in the hills.
+He came to the United States to study business, stayed, and built a corporate career. In 2022 he flew to Sri Lanka and, with friends, spent many trials blending tea with Sri Lankan fruits and native plants. Those blends became 50 Acres, the "private tea collection" he sells today: 19 teas, each a green or black tea from one region, high in the hills.
 
 ## Why premium tea is a search problem
 
@@ -46,7 +46,7 @@ When he decided to get serious about selling online, he asked me to look at the 
 
 ## Where did 50 Acres stand when we started?
 
-When we started on December 11, Google Merchant Center had rejected every product the store had sent it. The store was invisible on Google Shopping. On ChatGPT there was no product information at all.
+When we started on December 11, Google Merchant Center had rejected every product the store had sent it. The store was invisible on Google Shopping. On ChatGPT the store had no business profile and no product feed.
 
 And the words his customers might search for barely exist. Google's Keyword Planner shows "high elevation tea" at about 10 searches a month in the US, and "single origin tea" at about 260. "Ceylon tea" has about 14,800, and "jasmine green tea" about 9,900. His best selling point is what convinces people once they arrive. It is not what they type.
 
@@ -63,7 +63,7 @@ For 50 Acres, in about a week:
 - We rewrote the page titles to lead with "High Elevation Single Region Ceylon".
 - On ChatGPT, the business profile was verified and the product feed of the same 19 teas was accepted.
 
-Every change was a numbered item Manuja approved first, applied at night, with a copy of the old version kept so it could be put back.
+Every change to the website was a numbered item Manuja approved first, applied at night, with a copy of the old version kept so it could be put back.
 
 ## What is the result so far?
 
@@ -73,11 +73,11 @@ This is the only result we have for now.
   <img src="/images/ai-search-vs-seo-part-9-google-traffic.png" alt="Google Merchant Center chart, organic traffic to non-product pages on 50acres.com: 19 clicks, 1.26K impressions, 1.5% click-through rate, 0 purchases, up from 0. The line is flat at zero until December 10 and then rises to between 1 and 5 clicks a day." style="max-width: 100%; height: auto;" />
 </p>
 
-Merchant Center's report on the store's ordinary Google search links shows 1.26K impressions and 19 clicks in the period, up from 0, with a line that is flat until December 10 and then lifts. It shows 0 purchases from those links. The product listings themselves were seen only 22 times, with 1 click.
+Merchant Center's report on the store's ordinary Google search links shows 1.26K impressions and 19 clicks in the 28 days to December 18, up from 0 in the 28 days before, with a line that is flat until December 10 and then lifts. It shows 0 purchases from those links. The product listings themselves were seen only 22 times, with 1 click.
 
-I cannot say which change did this. Several landed in the same week, and Google does not say why it shows a site more. ChatGPT gives stores no report of how often they are shown, so for now we have nothing to show from that side.
+I cannot say which change did this. Several landed in the same week, and Google does not say why it shows a site more. I have not found a report in ChatGPT that tells a store how often it is shown, so for now we have nothing to show from that side.
 
-Being approved is also not being seen. When I searched the Google Shopping tab for ten of the most searched tea terms, such as "ceylon tea" and "jasmine green tea", 50 Acres did not appear in the first pages. It did appear for its own name and its exact product names.
+Being approved is also not being seen. When I searched the Google Shopping tab for ten tea searches, including the most searched ones such as "ceylon tea" and "jasmine green tea", 50 Acres did not appear in the first pages. It did appear for its own name and one exact product name I tried.
 
 ## Where do we go from here?
 
