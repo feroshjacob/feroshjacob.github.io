@@ -87,7 +87,6 @@ These are the directions we are working on. The next part covers them in detail.
 2. **Give AI search the details it reads.** Google's AI report for his category lists flavour, form and size as the details it uses. None of his products carries them yet.
 3. **Better photos and real reviews.** Each tea has one photo and no reviews.
 4. **Measure ChatGPT.** Count visits that come from chatgpt.com, and ask a fixed set of buyer questions on a schedule to see whether 50 Acres is named, the method from [Part 2](/posts/2026/10/24/ai-search-vs-seo-part-2-google-picked-one-plumber-chatgpt-picked-another).
-5. **Read the search words.** Google Search Console can show which searches brought visitors to each page. That needs Manuja's permission, which we have asked for.
 
 ## What I am not claiming
 
