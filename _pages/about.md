@@ -26,7 +26,7 @@ Professionally, I have worked across retail, healthcare, and employment domains,
 {%- endfor %}
 </ul>
 
-[All articles]({{ base_path }}/posts/) | [Article series]({{ base_path }}/series/)
+[All articles]({{ base_path }}/posts/) and [article series]({{ base_path }}/series/)
 
 ### Expertise
 
