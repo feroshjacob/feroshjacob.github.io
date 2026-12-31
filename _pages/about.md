@@ -16,6 +16,18 @@ I hold a Ph.D. in computer science from The University of Alabama and an M.S. in
 
 Professionally, I have worked across retail, healthcare, and employment domains, often with search technology teams building systems that connect users with relevant information, products, jobs, services, and answers. This site collects my writing, publications, talks, teaching, theses, and CV.
 
+### Latest articles
+
+{% include base_path %}
+
+<ul>
+{%- for post in site.posts limit: 10 %}
+  <li><a href="{{ base_path }}{{ post.url }}">{{ post.title | escape_once }}</a>, {{ post.date | date: "%B %d, %Y" }}</li>
+{%- endfor %}
+</ul>
+
+[All articles]({{ base_path }}/posts/) | [Article series]({{ base_path }}/series/)
+
 ### Expertise
 
 - Software engineering and software maintenance
